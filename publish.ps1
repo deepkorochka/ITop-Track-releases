@@ -44,4 +44,16 @@ if ($changes.Trim().Length -gt 0) {
 
 & $git push -u origin main
 
+# jsDelivr держит файлы ветки в кэше до 12 часов — сбрасываем, иначе телефон
+# увидит старый version.json или старый APK.
+$purge = "https://purge.jsdelivr.net/gh/deepkorochka/ITop-Track-releases@main"
+foreach ($file in @("version.json", $apkName)) {
+    try {
+        Invoke-RestMethod -Uri "$purge/$file" -TimeoutSec 25 | Out-Null
+        Write-Host "Кэш jsDelivr сброшен: $file"
+    } catch {
+        Write-Host "jsDelivr purge не ответил для $file : $($_.Exception.Message)"
+    }
+}
+
 Write-Host "Готово. Приложение увидит ключ $($version.key) в течение 6 часов (или по кнопке «Обновление»)."
