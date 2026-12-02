@@ -1,4 +1,5 @@
-# Публикация обновления в github.com/deepkorochka/ITop-Track по SSH.
+# Публикация обновления в публичный канал github.com/deepkorochka/ITop-Track-releases по SSH.
+# Исходники лежат отдельно, в приватном репозитории deepkorochka/ITop-Track.
 # Использование:  .\publish.ps1 -Message "release 1.1"
 param(
     [string]$Message = "release"
@@ -29,7 +30,7 @@ Set-Location $root
 
 if (-not (Test-Path (Join-Path $root ".git"))) {
     & $git init -b main | Out-Null
-    & $git remote add origin "git@github.com:deepkorochka/ITop-Track.git"
+    & $git remote add origin "git@github.com:deepkorochka/ITop-Track-releases.git"
 }
 
 & $git add -A
