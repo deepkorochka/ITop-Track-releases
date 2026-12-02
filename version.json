@@ -1,0 +1,7 @@
+{
+  "key": "ITOP-2026-12-02-A7F3C9",
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apk": "https://raw.githubusercontent.com/deepkorochka/ITop-Track/main/ITop-Track-1.1.apk",
+  "notes": "Виджет держит текст по центру при любой высоте. Кнопка «Обновить»: скачивает APK с GitHub и ставит его."
+}
