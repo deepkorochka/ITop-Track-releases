@@ -33,6 +33,16 @@ if (-not (Test-Path (Join-Path $root ".git"))) {
     & $git remote add origin "git@github.com:deepkorochka/ITop-Track-releases.git"
 }
 
+# Прошлые версии не храним: в канале должен лежать только текущий APK,
+# чтобы старую сборку нельзя было скачать и поставить.
+Get-ChildItem $root -Filter "ITop-Track-*.apk" |
+    Where-Object { $_.Name -ne $apkName } |
+    ForEach-Object {
+        & $git rm --cached --ignore-unmatch --quiet $_.Name 2>$null | Out-Null
+        Remove-Item $_.FullName -Force
+        Write-Host "Удалён старый APK: $($_.Name)"
+    }
+
 & $git add -A
 $changes = (& $git status --porcelain) -join "`n"
 if ($changes.Trim().Length -gt 0) {
@@ -56,4 +66,4 @@ foreach ($file in @("version.json", $apkName)) {
     }
 }
 
-Write-Host "Готово. Приложение увидит ключ $($version.key) в течение 6 часов (или по кнопке «Обновление»)."
+Write-Host "Готово. Проверка версии идёт при каждом открытии приложения."
