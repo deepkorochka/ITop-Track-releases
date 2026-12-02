@@ -4,5 +4,5 @@
   "versionName": "1.3",
   "apk": "https://cdn.jsdelivr.net/gh/deepkorochka/ITop-Track-releases@main/ITop-Track-1.3.apk",
   "apkAlt": "https://raw.githubusercontent.com/deepkorochka/ITop-Track-releases/main/ITop-Track-1.3.apk",
-  "notes": "Короткие кабинеты в виджете: ПК1, ЛК1, 305. В меню «О приложении» — сколько людей пользуется. Исправлена раскладка виджета."
+  "notes": "Короткие кабинеты в виджете: ПК1, ЛК1, 305. В меню «О приложении» — счётчик пользователей."
 }
