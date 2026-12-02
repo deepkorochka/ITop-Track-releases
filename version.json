@@ -1,8 +1,8 @@
 {
-  "key": "ITOP-2026-12-02-C3E9A1",
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apk": "https://cdn.jsdelivr.net/gh/deepkorochka/ITop-Track-releases@main/ITop-Track-1.2.apk",
-  "apkAlt": "https://raw.githubusercontent.com/deepkorochka/ITop-Track-releases/main/ITop-Track-1.2.apk",
-  "notes": "Приложение теперь называется ITop-Track, новая иконка. Кнопка добавления пары скрыта, пока версия не проверена. Старые версии не устанавливаются."
+  "key": "ITOP-2026-12-02-D4B2E7",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apk": "https://cdn.jsdelivr.net/gh/deepkorochka/ITop-Track-releases@main/ITop-Track-1.3.apk",
+  "apkAlt": "https://raw.githubusercontent.com/deepkorochka/ITop-Track-releases/main/ITop-Track-1.3.apk",
+  "notes": "Короткие кабинеты в виджете: ПК1, ЛК1, 305. В меню «О приложении» — сколько людей пользуется. Исправлена раскладка виджета."
 }
