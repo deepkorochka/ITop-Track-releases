@@ -1,8 +1,8 @@
 {
-  "key": "ITOP-2026-12-02-A7F3D9",
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apk": "https://cdn.jsdelivr.net/gh/deepkorochka/ITop-Track-releases@main/ITop-Track-1.1.apk",
-  "apkAlt": "https://raw.githubusercontent.com/deepkorochka/ITop-Track-releases/main/ITop-Track-1.1.apk",
-  "notes": "Виджет держит текст по центру при любой высоте. Кнопка «Обновить»: скачивает APK с GitHub и ставит его."
+  "key": "ITOP-2026-12-02-C3E9A1",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apk": "https://cdn.jsdelivr.net/gh/deepkorochka/ITop-Track-releases@main/ITop-Track-1.2.apk",
+  "apkAlt": "https://raw.githubusercontent.com/deepkorochka/ITop-Track-releases/main/ITop-Track-1.2.apk",
+  "notes": "Приложение теперь называется ITop-Track, новая иконка. Кнопка добавления пары скрыта, пока версия не проверена. Старые версии не устанавливаются."
 }
